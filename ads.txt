@@ -1,4 +1,12 @@
 # Mowplayer
+mgid.com, 1000915, DIRECT, d4c29acad76ce94f
+adform.com, 3448, RESELLER, 9f5210a2f0999e32
+pubmatic.com, 168313, RESELLER, 5d62403b186f2ace
+multibrain.tech, 96817, DIRECT
+gamoshi.io, 267-b6491, DIRECT, 20e30b2ae1f670f2
+rubiconproject.com, 26250, RESELLER
+triplelift.com, 14851, RESELLER
+pubmatic.com, 162270, RESELLER
 google.com, pub-9219954761243535, RESELLER, f08c47fec0942fa0
 google.com, pub-6864402317197092, RESELLER, f08c47fec0942fa0
 google.com, pub-5081196879566290, RESELLER, f08c47fec0942fa0
