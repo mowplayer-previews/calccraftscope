@@ -2572,3 +2572,9 @@ google.com,pub-7734005103835923,RESELLER,f08c47fec0942fa0
 krushmedia.com,AJxF6R489a9M6CaTvK,DIRECT
 video.unrulymedia.com,2736329702851200000,RESELLER
 inmobi.com,9b300ff061ff4501abcdd864e6c1cceb,RESELLER,83e75a7ae333ca9d
+blasto.ai, 639, DIRECT, 7e936b1feafdaa61
+contxtful.com, 260106, RESELLER
+wovenwn.com, 10007, RESELLER
+adagio.io, 1623, RESELLER
+improvedigital.com, 2423, RESELLER
+adipolo.com, 168, RESELLER
