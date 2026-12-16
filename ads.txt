@@ -544,7 +544,6 @@ pubmatic.com, 165116, RESELLER, 5d62403b186f2ace
 video.unrulymedia.com, 436487936, RESELLER
 exchange.loyal.app, AJxF6R45a9M6CaTvK, RESELLER
 tappx.com,43770,DIRECT,9f375a07da0318ec
-inventorypartnerdomain=tappx.com
 triplelift.com,11617,RESELLER,6c33edb13117fd86
 smartadserver.com,1692,RESELLER,060d053dcf45cbf3
 rubiconproject.com,13856,RESELLER,0bfd66d529a55807
@@ -1119,7 +1118,6 @@ smartadserver.com, 4727, RESELLER, 060d053dcf45cbf3
 appnexus.com, 10977, RESELLER
 openx.com, 564146156, DIRECT, 6a698e2ec38604c6
 aniview.com, 5aa7d2cc073ef475dd23afed,RESELLER,78b21b97965ec3f8
-inventorypartnerdomain=pmldigital.com
 google.com, pub-6437111524977299, DIRECT, f08c47fec0942fa0
 aniview.com, 69e61d6cf847bcb59a0ffd16, DIRECT, 78b21b97965ec3f8
 smartadserver.com, 4727-OB, RESELLER, 060d053dcf45cbf3
