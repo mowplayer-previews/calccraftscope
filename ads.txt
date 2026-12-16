@@ -2578,3 +2578,4 @@ wovenwn.com, 10007, RESELLER
 adagio.io, 1623, RESELLER
 improvedigital.com, 2423, RESELLER
 adipolo.com, 168, RESELLER
+dorvan.it, 151, DIRECT
