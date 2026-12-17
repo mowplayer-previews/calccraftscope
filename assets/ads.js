@@ -1,3 +1,5 @@
+/* Google tag (Analytics) */
+(function(w,d,id){w.dataLayer=w.dataLayer||[];function gtag(){w.dataLayer.push(arguments);}w.gtag=w.gtag||gtag;gtag('js',new Date());var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+id;(d.head||d.documentElement).appendChild(s);})(window,document,'GTM-WLQ3V3NV');
 /*
  * CalcCraftScope — ads setup
  * This file loads in the <head> of EVERY page. Edit only this file to change ad code site-wide.
